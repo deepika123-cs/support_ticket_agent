@@ -1,5 +1,3 @@
-
-
 # ==========================================
 # CORE_RAG.PY
 # Main workflow of Support Ticket Agent
